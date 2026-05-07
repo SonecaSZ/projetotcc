@@ -1,0 +1,5 @@
+tcc_env/
+datasets/
+runs/
+*.pt
+bus.jpg
