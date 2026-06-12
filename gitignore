@@ -1,0 +1,6 @@
+tcc_env/
+datasets/
+runs/
+*.pt
+bus.jpg
+evidencias_deteccao/
